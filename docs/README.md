@@ -40,6 +40,8 @@
 
 - [Development](development.md): run from source, `make` commands, tech stack,
   project layout and [translations](development.md#translations).
+- [Effort baseline](effort-baseline.md): F1.D1.WP1 reproducible environment,
+  migration fixtures, live API/browser smoke and delivery evidence (Italian).
 - [TECHNICAL.md](../TECHNICAL.md): Dev Machines specification and system reference.
 - Backend references in [BE/docs](../BE/docs): [assistant conversations](../BE/docs/conversations.md),
   [agent tasks](../BE/docs/agent-tasks.md), [GitHub integration](../BE/docs/github-integration.md),
