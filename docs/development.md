@@ -70,6 +70,10 @@ do not exist; use the package scripts in [UI/package.json](../UI/package.json) i
 (`npm run check`, `npm run test:unit`, `npm run test:e2e`). See
 [AGENTS/TOOLS.md](../AGENTS/TOOLS.md) for verified commands.
 
+For the isolated Effort baseline, see the [F1.D1.WP1 dossier](effort-baseline.md)
+for its Compose profile, required disposable database, migration fixtures and
+live API/browser smoke. It does not enable Dev Machines or Effort features.
+
 ## Tech stack
 
 | Layer             | Tech                                 | Role                                                                  |
